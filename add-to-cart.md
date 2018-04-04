@@ -66,7 +66,7 @@ Type: `number`
 
 If you use this binding you can easily override the quantity that will be added to the cart when the button is clicked. 
 
-> When the `[type]` is set to `'button'` this binding is ignored and the value from the editor is used instead.
+> When the `[type]` is **not** set to `'button'` this binding is ignored and the value from the editor is used instead.
 
 *@Output()*
 
